@@ -3,8 +3,8 @@ People who are at higher risk for severe illness: https://www.cdc.gov/coronaviru
 1.  Conditions
 People of all ages with underlying medical conditions, particularly if not well controlled, including:
 
-| Conditions                                        | ICD-10 code | CPT | Comments                                                                      |
-|--------------------|-------------|----------|----------------------------------------------------|
+| Conditions | ICD-10 code | CPT | Comments                                                                      |
+|--------------------|---------|---------|----------------------------------------------------|
 | Chronic lung disease or moderate to severe asthma | J40-J99     |     | include only lower respiratory diseases; moderate to severe is hard to define |
 | Obesity	E66| | |		note: it should be severe obesity (body mass index [BMI] of 40 or higher), need to combine with BMI | 
 | Diabetes|	E08-E13		| 
