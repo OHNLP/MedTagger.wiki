@@ -25,8 +25,8 @@ People of all ages with underlying medical conditions, particularly if not well 
 3. People who live in a nursing home or long-term care facility
 
 #  Code sources:
-* ICD: source:https://apps.who.int/classifications/apps/icd/icd10online2005/fr-icd.htm
+* ICD: source: https://apps.who.int/classifications/apps/icd/icd10online2005/fr-icd.htm
 * Bone marrow transplant: https://higherlogicdownload.s3.amazonaws.com/ASBMT/43a1f41f-55cb-4c97-9e78-c03e867db505/UploadedImages/BMT_Coding_Article_Final.pdf
 * Organ transplantation: https://coder.aapc.com/cpt-codes-range/61644
 * Dialysis: https://www.molinahealthcare.com/providers/wa/medicaid/comm/PDF/How-to-code-a-patient-on-Dialysis.pdf
-* AIDS:https://www.outsourcestrategies.com/blog/coding-for-hiv-and-aids-in-icd-10-important-clarifications.html
+* AIDS: https://www.outsourcestrategies.com/blog/coding-for-hiv-and-aids-in-icd-10-important-clarifications.html
