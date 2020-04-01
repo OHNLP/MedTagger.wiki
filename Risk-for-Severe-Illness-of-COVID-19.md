@@ -14,7 +14,7 @@ People of all ages with underlying medical conditions, particularly if not well 
 | Cancer| 	C00-C97;D37-D48	| 	
 | AIDS	| B20;Z21 | ||		
 | immune deficiencies	| D80-D89 | ||		
-| Bone marrow transplant	 | |	38205;38206;38230;38232;38207-38215;38240-38243	| 
+| Bone marrow transplant	 | |	38205; 38206; 38230; 38232; 38207-38215; 38240-38243	| 
 | Organ transplant	| 	0494T-0496T	| ||
 | Serious heart conditions	| I10-I69	| | 	Newly added; serious level is hard to define| 
 | Smoking	| F17. 200	||	Newly added| 
