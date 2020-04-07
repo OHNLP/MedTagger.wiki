@@ -17,7 +17,7 @@ People of all ages with underlying medical conditions, particularly if not well 
 | Bone marrow transplant	 | |	38205; 38206; 38230; 38232; 38207-38215; 38240-38243	| 
 | Organ transplant	| 	0494T-0496T	| ||
 | Serious heart conditions	| I10-I69	| | 	Newly added; serious level is hard to define| 
-| Smoking	| F17. 200	||	Newly added| 
+| Smoking	| F17. 200;Z87.891	||	Newly added| 
 |  Prolonged use of corticosteroids and other immune weakening medications| 	NA	| NA	| Medication administration to be defined| 
 |  Other immune weakening medications| 	NA	| NA	| Medication administration to be defined| 
 
