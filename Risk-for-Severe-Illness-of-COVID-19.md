@@ -1,6 +1,7 @@
 People who are at higher risk for severe illness: https://www.cdc.gov/coronavirus/2019-ncov/need-extra-precautions/people-at-higher-risk.html
 # Risk Factors 
 1.  Conditions
+
 People of all ages with underlying medical conditions, particularly if not well controlled, including:
 
 | Conditions | ICD-10 code | CPT | Comments                                                                      |
