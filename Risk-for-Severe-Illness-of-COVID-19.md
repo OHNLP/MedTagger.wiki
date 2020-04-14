@@ -1,13 +1,15 @@
 People who are at higher risk for severe illness: https://www.cdc.gov/coronavirus/2019-ncov/need-extra-precautions/people-at-higher-risk.html
 # Risk Factors 
-1.  Conditions
+1. People aged 65 years and older
+1. People who live in a nursing home or long-term care facility
+1. Medical  Conditions
 
 People of all ages with underlying medical conditions, particularly if not well controlled, including:
 
 | Conditions | ICD-10 code | CPT | Comments                                                                      |
 |--------------------|---------|---------|----------------------------------------------------|
 | Chronic lung disease or moderate to severe asthma | J40-J99     |     | include only lower respiratory diseases; moderate to severe is hard to define |
-| Obesity	E66| | |		note: it should be severe obesity (body mass index [BMI] of 40 or higher), need to combine with BMI | 
+| Obesity	| E66| |		note: it should be severe obesity (body mass index [BMI] of 40 or higher), need to combine with BMI | 
 | Diabetes|	E08-E13		| 
 | Chronic kidney disease undergoing dialysis |	N18.5, N18.6, Z99.2 |	90935- 90999 |	include only dialysis
 | Liver disease |	K70-K77	||
@@ -22,8 +24,6 @@ People of all ages with underlying medical conditions, particularly if not well 
 |  Prolonged use of corticosteroids and other immune weakening medications| 	NA	| NA	| Medication administration to be defined| 
 |  Other immune weakening medications| 	NA	| NA	| Medication administration to be defined| 
 
-2. People aged 65 years and older
-3. People who live in a nursing home or long-term care facility
 
 #  Code Sources
 * ICD: source: https://apps.who.int/classifications/apps/icd/icd10online2005/fr-icd.htm
